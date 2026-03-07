@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Profissional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">MeuPortfólio</div>
+        <ul class="nav-links">
+            <li><a href="#" class="tab-link active" onclick="openTab(event, 'home')">Início</a></li>
+            <li><a href="#" class="tab-link" onclick="openTab(event, 'certificados')">Certificados</a></li>
+            <li><a href="#" class="tab-link" onclick="openTab(event, 'curriculo')">Currículo</a></li>
+            <li><a href="#" class="tab-link" onclick="openTab(event, 'contato')">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section id="home" class="tab-content active">
+            <div class="hero-container">
+                <div class="profile-side">
+                    <div class="photo-frame">
+                        <img src="foto/pedro.png" alt="Pedro Arthur">
+                    </div>
+                    <h1>Pedro Arthur</h1>
+                    <span class="badge">Técnico em Informática (IFRO)</span>
+                    <p class="bio">Proativo, focado em resolução de problemas e apaixonado por transformar código em soluções reais.</p>
+                    
+                    <div class="social-mini-links">
+                        <span>📍 Porto Velho, RO</span>
+                    </div>
+                </div>
+
+                <div class="content-side">
+                    <div class="glass-card">
+                        <h3><i class="icon">🚀</i> Sobre Mim</h3>
+                        <p>Estudante do 3º ano no IFRO, unindo o aprendizado acadêmico com a prática operacional. Atualmente focado em evoluir no desenvolvimento de sistemas e infraestrutura de TI.</p>
+                    </div>
+
+                    <div class="timeline">
+                        <h3><i class="icon">💼</i> Experiência Profissional</h3>
+                        
+                        <div class="timeline-item">
+                            <div class="time-tag">Maio 2025 - Atual</div>
+                            <h4>Menor Aprendiz | Norte & Sul (IFRO)</h4>
+                            <p>Gestão de acervo (1.000+ exemplares), controle via Google Sheets e suporte administrativo direto a alunos e docentes.</p>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="time-tag">Março 2025 - Maio 2025</div>
+                            <h4>Estágio TI | SESAU</h4>
+                            <p>Suporte de 1º nível, manutenção de hardware, redes e configuração de sistemas Windows na CG-TI.</p>
+                        </div>
+                    </div>
+
+                    <div class="skills-tags">
+                        <span>Hardware</span>
+                        <span>Infraestrutura</span>
+                        <span>JavaScript</span>
+                        <span>Redes</span>
+                        <span>Pacote Office</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certificados" class="tab-content">
+            <div class="header-section">
+                <h2>📜 Minhas Certificações</h2>
+                <p>Formação contínua e especializações na área de tecnologia e dados.</p>
+            </div>
+
+            <div class="grid-certificados">
+                <div class="cv-card">
+                    <div class="cv-icon">JS</div>
+                    <h3>Lógica de Programação</h3>
+                    <p><strong>Alura</strong> - Mergulhe em programação com JavaScript (6h).</p>
+                    <span class="date-tag">Finalizado em 18/11/2024 </span>
+                    <a href="foto/Certificado-JS.pdf" download class="btn-cv">Ver PDF</a>
+                </div>
+
+                <div class="cv-card">
+                    <div class="cv-icon">BI</div>
+                    <h3>Intensivão de Power BI</h3>
+                    <p><strong>Hashtag Treinamentos</strong> - Participação em evento prático (8h).</p>
+                    <span class="date-tag">Concluído em 18/12/2025 </span>
+                    <a href="foto/Certificado-PowerBI.pdf" download class="btn-cv">Ver PDF</a>
+                </div>
+
+                <div class="cv-card">
+                    <div class="cv-icon">EX</div>
+                    <h3>Excel Express</h3>
+                    <p><strong>Simplifica Treinamentos</strong> - Foco em ferramentas de produtividade (10h).</p>
+                    <span class="date-tag">Realizado em Julho de 2024 </span>
+                    <a href="foto/Certificado - Simplifica Excel Express.pdf" download class="btn-cv">Ver PDF</a>
+                </div>
+
+                <div class="cv-card highlight">
+                    <div class="cv-icon">🎮</div>
+                    <h3>GameJamPlus 10ª Ed.</h3>
+                    <p><strong>Indie Hero</strong> - Participação como Jammer na etapa de 48 horas.</p>
+                    <span class="date-tag">Edição 2025/26 </span>
+                    <a href="foto/Certificate_Pedro Arthur.pdf" download class="btn-cv">Ver PDF</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="curriculo" class="tab-content">
+            <div class="cv-header">
+                <h2>📄 Currículo Profissional</h2>
+                <a href="foto/Currículo Atualizado 2026.pdf" download class="btn-download-cv">
+                    <i class="icon">📥</i> Baixar Currículo Completo
+                </a>
+            </div>
+
+            <div class="cv-grid">
+                <div class="cv-left">
+                    <div class="cv-block">
+                        <h3>🎓 Educação</h3>
+                        <div class="cv-item">
+                            <h4>Curso Técnico em Informática</h4>
+                            <p><strong>Instituto Federal de Rondônia (IFRO)</strong> </p>
+                            <span class="cv-date">2024 - 2026</span> 
+                            <p class="cv-location">📍 Av. Calama, 4985 - Porto Velho, RO</p> 
+                        </div>
+                    </div>
+
+                    <div class="cv-block">
+                        <h3>🗣️ Línguas</h3>
+                        <ul class="skill-list">
+                            <li>Português (Nativo) </li>
+                            <li>Inglês (Intermediário) </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="cv-block">
+                        <h3>🛠️ Habilidades Técnicas</h3>
+                        <div class="skill-bar-container">
+                            <span>Python & Java (Intermediário) </span>
+                            <div class="skill-bar"><div class="fill" style="width: 70%;"></div></div>
+                        </div>
+                        <div class="skill-bar-container">
+                            <span>JS, HTML & CSS (Básico) </span>
+                            <div class="skill-bar"><div class="fill" style="width: 50%;"></div></div>
+                        </div>
+                        <div class="skill-bar-container">
+                            <span>Excel & Power BI (Básico) </span>
+                            <div class="skill-bar"><div class="fill" style="width: 45%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cv-right">
+                    <div class="cv-block">
+                        <h3>🎯 Objetivo</h3>
+                        <p>Busco aplicar conhecimentos técnicos em desenvolvimento de sistemas ou suporte e manutenção de infraestrutura de TI, visando soluções eficientes e evolução profissional. </p>
+                    </div>
+
+                    <div class="cv-block">
+                        <h3>🧠 Resumo Profissional</h3>
+                        <p>Técnico em Informática em formação com perfil proativo. Experiência em suporte, manutenção de computadores e rotinas administrativas, buscando converter o aprendizado acadêmico em soluções de mercado. </p>
+                    </div>
+
+                    <div class="cv-block">
+                        <h3>🚀 Soft Skills</h3>
+                        <div class="tag-cloud">
+                            <span>Resolução de Problemas</span>
+                            <span>Proatividade</span>
+                            <span>Atendimento ao Público</span>
+                            <span>Organização de Inventário</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="tab-content">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Vamos construir algo juntos? 🚀</h2>
+                    <p>Estou disponível para novos desafios em desenvolvimento e suporte de TI. Escolha a melhor forma de falar comigo:</p>
+                    
+                    <div class="contact-cards">
+                        <div class="c-card" onclick="copyToClipboard('pedroarthsouza@gmail.com', this)">
+                            <div class="c-icon">📧</div>
+                            <div class="c-text">
+                                <span>E-mail</span>
+                                <strong>pedroarthsouza@gmail.com </strong>
+                            </div>
+                            <span class="tooltip">Clique para copiar</span>
+                        </div>
+
+                        <a href="https://wa.me/5569993068292" target="_blank" class="c-card whatsapp">
+                            <div class="c-icon">💬</div>
+                            <div class="c-text">
+                                <span>WhatsApp</span>
+                                <strong>(69) 99306-8292 </strong>
+                            </div>
+                            <span class="tooltip">Iniciar conversa</span>
+                        </a>
+
+                        <div class="c-card location">
+                            <div class="c-icon">📍</div>
+                            <div class="c-text">
+                                <span>Localização</span>
+                                <strong>Porto Velho, RO </strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-glass">
+                    <h3>Mande uma mensagem direta</h3>
+                    <form id="fast-contact" action="https://formspree.io/f/xdawkane" method="POST">
+                        <input type="text" name="nome" placeholder="Seu Nome" required>
+                        <input type="email" name="email" placeholder="Seu E-mail" required>
+                        <textarea name="mensagem" placeholder="No que posso te ajudar hoje?" rows="4" required></textarea>
+                        <button type="submit" class="btn-send">Enviar Mensagem ⚡</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,426 @@
+:root {
+    --primary-blue: #0a192f; /* Azul Marinho Profundo */
+    --accent-blue: #64ffda;  /* Detalhes em Ciano para destaque */
+    --text-gray: #8892b0;
+    --light-bg: #112240;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--primary-blue);
+    color: white;
+}
+
+/* Navegação */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10%;
+    background: rgba(10, 25, 47, 0.95);
+    position: sticky;
+    top: 0;
+    border-bottom: 1px solid var(--light-bg);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    background: var(--light-bg);
+    color: var(--accent-blue);
+}
+
+/* Lógica das Abas */
+.tab-content {
+    display: none; /* Esconde todas as seções por padrão */
+    padding: 50px 10%;
+    animation: fadeIn 0.5s ease;
+}
+
+.tab-content.active {
+    display: block; /* Mostra apenas a aba ativa */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Estilo do Currículo e Botão */
+.btn-download {
+    background: transparent;
+    border: 1px solid var(--accent-blue);
+    color: var(--accent-blue);
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.btn-download:hover {
+    background: rgba(100, 255, 218, 0.1);
+}
+
+/* Container Principal da Home */
+.hero-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/* Moldura da Foto com Brilho */
+.photo-frame {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid var(--accent-blue);
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(100, 255, 218, 0.3);
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Lado do Perfil */
+.profile-side h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.badge {
+    background: var(--accent-blue);
+    color: var(--primary-blue);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* Cards com Efeito Vidro (Glassmorphism) */
+.glass-card {
+    background: rgba(17, 34, 64, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid rgba(100, 255, 218, 0.1);
+    margin-bottom: 25px;
+}
+
+/* Linha do Tempo Estilizada */
+.timeline-item {
+    border-left: 2px solid var(--accent-blue);
+    padding-left: 20px;
+    padding-bottom: 20px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -7px;
+    top: 0;
+    width: 12px;
+    height: 12px;
+    background: var(--accent-blue);
+    border-radius: 50%;
+}
+
+.time-tag {
+    font-size: 0.8rem;
+    color: var(--accent-blue);
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Tags de Habilidades */
+.skills-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-tags span {
+    background: #1d3359;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    border: 1px solid rgba(100, 255, 218, 0.2);
+}
+
+/* Layout da Grade */
+.grid-curriculos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding-top: 30px;
+}
+
+/* O Card Interativo */
+.cv-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    backdrop-filter: blur(5px);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efeito de Hover (Brilho e Elevação) */
+.cv-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    background: rgba(100, 255, 218, 0.05);
+    border-color: var(--accent-blue);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4), 0 0 15px rgba(100, 255, 218, 0.2);
+}
+
+.cv-icon {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--accent-blue);
+    margin-bottom: 15px;
+}
+
+.cv-card h3 {
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.cv-card p {
+    color: var(--text-gray);
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+/* Botão de Download Estilizado */
+.btn-cv {
+    display: inline-block;
+    padding: 10px 20px;
+    background: transparent;
+    border: 1px solid var(--accent-blue);
+    color: var(--accent-blue);
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-cv:hover {
+    background: var(--accent-blue);
+    color: var(--primary-blue);
+    box-shadow: 0 0 20px var(--accent-blue);
+}
+
+/* Destaque para a GameJam */
+.cv-card.highlight {
+    border-color: #f39c12; /* Um tom dourado para destacar a conquista */
+}
+
+.cv-card.highlight .cv-icon {
+    color: #f39c12;
+}
+
+.date-tag {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--accent-blue);
+    margin-bottom: 15px;
+    opacity: 0.8;
+    font-style: italic;
+}
+
+/* Mantendo o grid organizado */
+.grid-certificados {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.cv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--light-bg);
+    padding-bottom: 15px;
+}
+
+.cv-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+}
+
+.cv-block {
+    margin-bottom: 30px;
+}
+
+.cv-block h3 {
+    color: var(--accent-blue);
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Barras de Habilidade */
+.skill-bar-container {
+    margin-bottom: 15px;
+}
+
+.skill-bar-container span {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    color: var(--text-gray);
+}
+
+.skill-bar {
+    background: #1d3359;
+    height: 8px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.fill {
+    background: var(--accent-blue);
+    height: 100%;
+    box-shadow: 0 0 10px var(--accent-blue);
+    transition: width 1s ease-in-out;
+}
+
+/* Tags Cloud */
+.tag-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag-cloud span {
+    background: rgba(100, 255, 218, 0.1);
+    color: var(--accent-blue);
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    border: 1px solid rgba(100, 255, 218, 0.3);
+}
+
+.btn-download-cv {
+    background: var(--accent-blue);
+    color: var(--primary-blue);
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-download-cv:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(100, 255, 218, 0.4);
+}
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    perspective: 1000px;
+}
+
+.c-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(100, 255, 218, 0.2);
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: 0.4s;
+    text-decoration: none;
+    color: inherit;
+    position: relative;
+}
+
+.c-card:hover {
+    background: rgba(100, 255, 218, 0.1);
+    transform: translateX(10px);
+    border-color: var(--accent-blue);
+}
+
+.c-icon { font-size: 2rem; }
+
+.tooltip {
+    position: absolute;
+    right: 20px;
+    font-size: 0.7rem;
+    color: var(--accent-blue);
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.c-card:hover .tooltip { opacity: 1; }
+
+/* Formulário Estilo Vidro */
+.contact-form-glass {
+    background: rgba(17, 34, 64, 0.8);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.contact-form-glass input, .contact-form-glass textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background: rgba(10, 25, 47, 0.5);
+    border: 1px solid #233554;
+    border-radius: 5px;
+    color: white;
+    outline: none;
+}
+
+.contact-form-glass input:focus { border-color: var(--accent-blue); }
+
+.btn-send {
+    width: 100%;
+    padding: 15px;
+    background: transparent;
+    border: 2px solid var(--accent-blue);
+    color: var(--accent-blue);
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-send:hover {
+    background: var(--accent-blue);
+    color: var(--primary-blue);
+    box-shadow: 0 0 20px rgba(100, 255, 218, 0.4);
+}
